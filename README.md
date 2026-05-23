@@ -1,0 +1,2 @@
+# serknet.docs
+documentation
